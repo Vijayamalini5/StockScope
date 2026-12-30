@@ -1,0 +1,199 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+button, input, select {
+  font: inherit;
+}
+/* Compare Stocks Page */
+.compare-page {
+  padding: 25px;
+}
+
+.compare-page h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.compare-page > p {
+  color: #a5aec5;
+  margin-bottom: 25px;
+}
+
+.compare-selection {
+  background: #151b30;
+  padding: 22px;
+  border-radius: 16px;
+  margin: 20px 0;
+  border: 1px solid #29324d;
+}
+
+.compare-selection h3 {
+  color: #ffffff;
+  margin-bottom: 18px;
+}
+
+.compare-selection label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #202943;
+  color: #ffffff;
+  padding: 14px 18px;
+  margin: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.compare-selection label:hover {
+  background: #353d61;
+  transform: translateY(-3px);
+}
+
+.compare-selection input {
+  accent-color: #a78bfa;
+  width: 17px;
+  height: 17px;
+}
+
+.compare-page .table-card {
+  background: #151b30;
+  padding: 22px;
+  border-radius: 16px;
+  border: 1px solid #29324d;
+  overflow-x: auto;
+}
+
+.compare-page .table-card h2 {
+  color: #ffffff;
+  margin-bottom: 18px;
+}
+
+.compare-page table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.compare-page th {
+  color: #a78bfa;
+  padding: 15px;
+  text-align: left;
+  background: #202943;
+}
+
+.compare-page td {
+  color: #e2e8f0;
+  padding: 15px;
+  border-bottom: 1px solid #29324d;
+}
+
+.compare-page tr:hover td {
+  background: #202943;
+}
+
+@media (max-width: 600px) {
+  .compare-page {
+    padding: 12px;
+  }
+
+  .compare-selection label {
+    display: flex;
+    margin: 8px 0;
+  }
+}
+/* Professional Dashboard Header */
+.main h1 {
+  color: #100f0f;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #9ca8c5;
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+/* Dashboard Summary Cards */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin: 25px 0 35px;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #1b2540, #151b30);
+  border: 1px solid #303c5c;
+  border-radius: 18px;
+  padding: 25px;
+  min-height: 145px;
+  transition: 0.3s ease;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  border-color: #a78bfa;
+  box-shadow: 0 12px 30px rgba(167, 139, 250, 0.12);
+}
+
+.stat-card h3 {
+  color: #a5b1cc;
+  font-size: 14px;
+  margin: 14px 0 8px;
+}
+
+.stat-card h2 {
+  color: #ffffff;
+  font-size: 27px;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+/* Stock Performance Chart */
+.chart-card {
+  background: linear-gradient(135deg, #1b2540, #151b30);
+  border: 1px solid #303c5c;
+  border-radius: 18px;
+  padding: 24px;
+  margin: 25px 0 35px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.chart-card h2 {
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.chart-card p {
+  color: #9ca8c5;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+  .chart-card {
+    padding: 14px;
+  }
+}
